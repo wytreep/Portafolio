@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Edwin Carabalí | Desarrollador backend junior en Cali</title>
-  <meta name="description" content="Estudiante de Ingeniería de Sistemas en Cali. Construyo APIs REST con NestJS, TypeScript y PostgreSQL. Busco posición junior o pasantía en backend.">
+  <meta name="description" content="Estudiante de Ingeniería de Sistemas en Cali. Construyo APIs REST con NestJS, TypeScript, PHP 8 y PostgreSQL. Busco posición junior o pasantía en backend.">
   <meta property="og:title" content="Edwin Carabalí | Desarrollador backend junior">
-  <meta property="og:description" content="APIs REST con NestJS, TypeScript y PostgreSQL. Disponible para posición junior o pasantía.">
+  <meta property="og:description" content="APIs REST con NestJS, TypeScript, PHP 8 y PostgreSQL. Disponible para posición junior o pasantía.">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +29,7 @@
     <main>
       <div class="hero">
         <div>
-          <h1>Construyo backends con NestJS y TypeScript.</h1>
+          <h1>Construyo backends con NestJS, TypeScript y PHP.</h1>
           <p class="lead">Soy estudiante de Ingeniería de Sistemas en Cali (7.º semestre, graduación esperada en junio de 2028) y busco una posición como desarrollador backend junior o una pasantía. Diseño APIs REST con autenticación segura, bases de datos relacionales y pruebas automatizadas.</p>
           <div class="actions">
             <a class="btn primary" href="#proyectos">Ver proyectos</a>
@@ -38,16 +38,17 @@
           </div>
         </div>
 
-        <div class="api" role="img" aria-label="Resumen en formato de respuesta de API: rol backend junior, stack NestJS, TypeScript, PostgreSQL y Redis, ubicado en Cali, disponibilidad inmediata.">
+        <div class="api" role="img" aria-label="Resumen en formato de respuesta de API: rol backend junior, stack NestJS, TypeScript, PHP 8, PostgreSQL y Redis, ubicado en Cali, disponibilidad inmediata.">
           <span class="l" style="--i:0"><span class="req">GET /edwin</span></span>
           <span class="l" style="--i:1"><span class="ok">200</span>OK</span>
           <span class="l" style="--i:2">{</span>
           <span class="l" style="--i:3">  <span class="k">"rol"</span>: <span class="s">"Backend junior"</span>,</span>
           <span class="l" style="--i:4">  <span class="k">"stack"</span>: [<span class="s">"NestJS"</span>, <span class="s">"TypeScript"</span>,</span>
-          <span class="l" style="--i:5">            <span class="s">"PostgreSQL"</span>, <span class="s">"Redis"</span>],</span>
-          <span class="l" style="--i:6">  <span class="k">"ciudad"</span>: <span class="s">"Cali, Colombia"</span>,</span>
-          <span class="l" style="--i:7">  <span class="k">"disponible"</span>: <span class="s">"de inmediato"</span></span>
-          <span class="l" style="--i:8">}</span>
+          <span class="l" style="--i:5">            <span class="s">"PHP 8"</span>, <span class="s">"PostgreSQL"</span>,</span>
+          <span class="l" style="--i:6">            <span class="s">"MongoDB"</span>, <span class="s">"Redis"</span>],</span>
+          <span class="l" style="--i:7">  <span class="k">"ciudad"</span>: <span class="s">"Cali, Colombia"</span>,</span>
+          <span class="l" style="--i:8">  <span class="k">"disponible"</span>: <span class="s">"de inmediato"</span></span>
+          <span class="l" style="--i:9">}</span>
         </div>
       </div>
 
@@ -56,16 +57,25 @@
         <p class="sub">Lo que he construido, con el stack y mi parte en cada uno.</p>
 
         <article class="row">
-          <h3>ProLink<span class="when">Desde mayo de 2026</span></h3>
+          <h3>ProLink<span class="when">Desde mayo de 2026 · en curso</span></h3>
           <div>
-            <p>Plataforma de servicios que conecta a proveedores con clientes. Lidero el diseño de la arquitectura y del modelo de datos relacional, y construyo los endpoints principales de la API para la autenticación segura y los permisos por rol.</p>
-            <span class="stack">TypeScript, Node.js, NestJS, PostgreSQL</span>
+            <p>App móvil de empleabilidad y finanzas para estudiantes universitarios: ofertas de prácticas, brecha de habilidades y presupuesto personal. Diseño la arquitectura en 3 capas y el modelo de datos del backend (Node.js, Express y TypeScript sobre MongoDB Atlas), la autenticación con roles de estudiante y empresa, el OTP de 6 dígitos y la sincronización offline sin duplicados. Traduje 8 épicas y 32 historias de usuario a endpoints y modelos en Jira.</p>
+            <span class="stack">React Native, Expo, Node.js, Express, TypeScript, MongoDB</span>
           </div>
-          <a class="go" href="https://github.com/wytreep/prolink-PL">Ver código</a>
+          <a class="go" href="https://github.com/wytreep/prolink">Ver código</a>
         </article>
 
         <article class="row">
-          <h3>UNI-VIRTUAL<span class="when">Marzo a abril de 2026</span></h3>
+          <h3>Gestión Comercial<span class="when">Septiembre a noviembre de 2026</span></h3>
+          <div>
+            <p>ERP ligero para negocios que compran, almacenan y venden por peso o por unidad. Construí la API REST en PHP 8.4 + MySQL 8 y la interfaz en React 18 + TypeScript: autenticación JWT con refresh token, rate limiting persistido en MySQL, roles jerárquicos validados en la API, cartera, caja, estado de resultados e indicadores (margen, punto de equilibrio, DSO, rotación), reportes PDF y escaneo por QR.</p>
+            <span class="stack">PHP 8.4, MySQL 8, React 18, TypeScript, Docker, nginx, PHPUnit</span>
+          </div>
+          <a class="go" href="https://github.com/wytreep/gestion-comercial">Ver código</a>
+        </article>
+
+        <article class="row">
+          <h3>UNI-VIRTUAL<span class="when">2026-I · equipo de 6</span></h3>
           <div>
             <p>Plataforma académica (LMS) modular con arquitectura MVC y 4 roles de usuario (administrador, profesor, estudiante y directivo). Su API REST tiene más de 21 endpoints y entrega video con HTTP Range. Apliqué patrones de diseño (Singleton PDO, Template Method, Composite), pruebas automatizadas y Scrum en Jira durante 5 sprints.</p>
             <span class="stack">PHP 8 (MVC), MySQL 8, React 18, Pytest, Playwright, Selenium, Jitsi API, Jira</span>
@@ -74,12 +84,21 @@
         </article>
 
         <article class="row">
-          <h3>Reity<span class="when">2026 hasta hoy</span></h3>
+          <h3>Reity<span class="when">2026</span></h3>
           <div>
-            <p>App móvil de finanzas personales. Construí la API REST (transacciones, categorías y presupuestos con alertas al 80 % y al 100 %) y las pantallas de panel, transacciones y presupuestos. Agregué protección contra fuerza bruta, bloqueo de cuenta, registro de auditoría, política de contraseñas, CORS estricto y recuperación de contraseña con código por correo.</p>
+            <p>App móvil de finanzas personales. Construí la API REST con NestJS, TypeORM, PostgreSQL y Redis (transacciones, categorías y presupuestos con alertas al 80 % y al 100 %) y las pantallas de panel, transacciones y presupuestos. Agregué rotación de refresh tokens, bloqueo de cuenta, OTP por correo, rate limiting, CORS estricto, Helmet con CSP, logs de auditoría y criterios de la Ley 1581.</p>
             <span class="stack">React Native, Expo, NestJS, TypeScript, TypeORM, PostgreSQL, Redis</span>
           </div>
-          <span class="none">Sin repositorio público aún</span>
+          <a class="go" href="https://github.com/wytreep/Reity">Ver código</a>
+        </article>
+
+        <article class="row">
+          <h3>Chulito<span class="when">2026 · fase de diseño</span></h3>
+          <div>
+            <p>Confirmación compartida de pagos y libro diario para pequeños negocios. Redacté PRD, SRS y ADR, un modelo de amenazas STRIDE y políticas de datos alineadas con la Ley 1581, y un prototipo en Python con pruebas unitarias.</p>
+            <span class="stack">Python, PRD, SRS, ADR, STRIDE, Ley 1581</span>
+          </div>
+          <a class="go" href="https://github.com/wytreep/Chulito">Ver código</a>
         </article>
 
         <ul class="more">
@@ -94,16 +113,20 @@
           <h3>Ingeniería de Sistemas y Computación<span class="when">2022 hasta hoy</span></h3>
           <p>Institución Universitaria Antonio José Camacho (UNIAJC), Cali. 7.º semestre. Énfasis en backend, arquitectura de software, bases de datos relacionales y redes. Materias relevantes: Bases de datos, Redes de computadores, Ingeniería de software y Programación. Graduación esperada: junio de 2028.</p>
         </div>
+        <div class="row">
+          <h3>Linux Unhatched<span class="when">2026</span></h3>
+          <p>Certificación de Cisco Networking Academy a través del programa de The Linux Foundation. Fundamentos de Linux, línea de comandos y sistema de archivos.</p>
+        </div>
       </section>
 
       <section id="habilidades" aria-labelledby="h-habilidades">
         <h2 id="h-habilidades">Habilidades</h2>
         <dl class="skills">
-          <dt>Backend (stack principal)</dt><dd>TypeScript, NestJS, PHP 8 (POO/MVC), Python, FastAPI, REST APIs</dd>
-          <dt>Bases de datos y caché</dt><dd>PostgreSQL, MySQL 8, Redis, SQLite</dd>
-          <dt>DevOps, pruebas y herramientas</dt><dd>Docker, Docker Compose, Git, GitHub, Linux, Pytest, Playwright, Selenium, Jira, Scrum</dd>
-          <dt>Arquitectura y seguridad</dt><dd>Patrones de diseño (Singleton, Composite, Strategy, Builder, Template Method), JWT, RBAC, Bcrypt, SHA-256</dd>
-          <dt>Frontend y móvil</dt><dd>React 18, React Native, Expo, Java Android, HTML5, CSS3, JavaScript ES6+</dd>
+          <dt>Backend (stack principal)</dt><dd>TypeScript, Node.js, NestJS, Express, PHP 8.4 (POO/MVC), Python, FastAPI, REST APIs</dd>
+          <dt>Bases de datos y caché</dt><dd>PostgreSQL, MySQL 8, MongoDB, Redis, SQLite, TypeORM</dd>
+          <dt>DevOps, pruebas y herramientas</dt><dd>Docker, Docker Compose, nginx, Git, GitHub, Linux, Pytest, Playwright, Selenium, PHPUnit, Jira, Scrum</dd>
+          <dt>Arquitectura y seguridad</dt><dd>Patrones de diseño (Singleton, Composite, Strategy, Builder, Template Method), JWT y refresh tokens, RBAC, OTP, Bcrypt, rate limiting, OWASP, Ley 1581 de 2012</dd>
+          <dt>Frontend y móvil</dt><dd>React 18, React Native, Expo, JavaScript ES6+, TypeScript, Tailwind CSS, HTML5, CSS3, Java Android</dd>
           <dt>Idiomas</dt><dd>Español nativo. Inglés A2: leo documentación técnica y código.</dd>
         </dl>
       </section>
