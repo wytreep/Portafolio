@@ -371,6 +371,7 @@
   if (form && input) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
+      if (busy) return;
       var text = input.value.trim();
       if (!text) return;
       input.value = "";
