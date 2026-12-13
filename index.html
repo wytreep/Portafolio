@@ -8,130 +8,207 @@
   <meta property="og:title" content="Edwin Carabalí | Desarrollador backend junior">
   <meta property="og:description" content="APIs REST con NestJS, TypeScript, PHP 8 y PostgreSQL. Disponible para posición junior o pasantía.">
   <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b6e6b'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='24' fill='%23fff' text-anchor='middle'%3E%3C/%3E%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body id="top">
   <a class="skip" href="#proyectos">Saltar al contenido</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
 
   <div class="wrap">
     <header class="top">
-      <a class="brand" href="#top">Edwin Carabalí</a>
+      <a class="brand" href="#top"><span class="dot" aria-hidden="true"></span>Edwin Carabalí</a>
       <nav aria-label="Principal">
         <a href="#proyectos">Proyectos</a>
         <a href="#educacion">Educación</a>
+        <a href="#habilidades">Habilidades</a>
         <a href="#contacto">Contacto</a>
       </nav>
     </header>
 
     <main>
-      <div class="hero">
-        <div>
-          <h1>Construyo backends con NestJS, TypeScript y PHP.</h1>
+      <section class="hero" aria-labelledby="h-hero">
+        <div class="hero-copy">
+          <p class="kicker"><span class="live" aria-hidden="true"></span> Disponible para junior o pasantía</p>
+          <h1 id="h-hero">Construyo <span class="mark">backends</span> que no se caen.</h1>
           <p class="lead">Soy estudiante de Ingeniería de Sistemas en Cali (7.º semestre, graduación esperada en junio de 2028) y busco una posición como desarrollador backend junior, una pasantía o un cargo de soporte TI junior. Diseño APIs REST con autenticación segura, bases de datos relacionales y pruebas automatizadas, y tengo formación en Linux, redes, Microsoft 365 y ciberseguridad.</p>
           <div class="actions">
-            <a class="btn primary" href="#proyectos">Ver proyectos</a>
-            <a class="btn" href="#contacto">Escribirme</a>
+            <a class="btn primary" href="#proyectos">Ver proyectos <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn" href="#contacto">Escríbeme</a>
             <a class="textlink" href="CV_Edwin_Carabali.pdf" download>Descargar CV</a>
           </div>
         </div>
 
-        <div class="api" role="img" aria-label="Resumen en formato de respuesta de API: rol backend junior, stack NestJS, TypeScript, PHP 8, PostgreSQL y Redis, ubicado en Cali, disponibilidad inmediata.">
-          <span class="l" style="--i:0"><span class="req">GET /edwin</span></span>
-          <span class="l" style="--i:1"><span class="ok">200</span>OK</span>
-          <span class="l" style="--i:2">{</span>
-          <span class="l" style="--i:3">  <span class="k">"rol"</span>: <span class="s">"Backend junior"</span>,</span>
-          <span class="l" style="--i:4">  <span class="k">"stack"</span>: [<span class="s">"NestJS"</span>, <span class="s">"TypeScript"</span>,</span>
-          <span class="l" style="--i:5">            <span class="s">"PHP 8"</span>, <span class="s">"PostgreSQL"</span>,</span>
-          <span class="l" style="--i:6">            <span class="s">"MongoDB"</span>, <span class="s">"Redis"</span>],</span>
-          <span class="l" style="--i:7">  <span class="k">"ciudad"</span>: <span class="s">"Cali, Colombia"</span>,</span>
-          <span class="l" style="--i:8">  <span class="k">"disponible"</span>: <span class="s">"de inmediato"</span></span>
-          <span class="l" style="--i:9">}</span>
-        </div>
-      </div>
+        <div class="stage">
+          <div class="bubble" id="hero-bubble">
+            <p><strong>¡Hola!</strong> Soy Píxel, el robot de Edwin. ¿Te muestro lo que sabe hacer?</p>
+            <div class="bubble-actions">
+              <button type="button" class="chip" data-bubble="tour">Dale, muéstrame</button>
+              <button type="button" class="chip" data-bubble="who">¿Quién es Edwin?</button>
+            </div>
+          </div>
 
-      <section id="proyectos" aria-labelledby="h-proyectos">
+          <svg class="mascot mascot-hero" viewBox="0 0 120 150" aria-hidden="true" focusable="false">
+            <g class="m-float">
+              <line class="antenna" x1="60" y1="18" x2="60" y2="33"/>
+              <circle class="bulb" cx="60" cy="14" r="6"/>
+              <rect class="shell" x="18" y="30" width="84" height="58" rx="18"/>
+              <rect class="screen" x="30" y="42" width="60" height="34" rx="12"/>
+              <g class="eyes">
+                <circle class="eye" cx="48" cy="59" r="6.5"/>
+                <circle class="eye" cx="72" cy="59" r="6.5"/>
+                <circle class="pupil" cx="48" cy="59" r="2.6"/>
+                <circle class="pupil" cx="72" cy="59" r="2.6"/>
+              </g>
+              <path class="mouth" d="M53 68 Q60 73 67 68"/>
+              <rect class="shell" x="34" y="92" width="52" height="36" rx="12"/>
+              <text class="chest" x="60" y="116" text-anchor="middle">&lt;/&gt;</text>
+              <g class="arm arm-l"><rect x="20" y="96" width="14" height="30" rx="7"/></g>
+              <g class="arm arm-r"><rect x="86" y="96" width="14" height="30" rx="7"/></g>
+              <rect class="foot" x="40" y="130" width="16" height="8" rx="4"/>
+              <rect class="foot" x="64" y="130" width="16" height="8" rx="4"/>
+            </g>
+          </svg>
+
+          <div class="api" role="img" aria-label="Resumen en formato de respuesta de API: rol backend junior, stack NestJS, TypeScript, PHP 8, PostgreSQL y Redis, ubicado en Cali, disponibilidad inmediata.">
+            <span class="l" style="--i:0"><span class="req">GET /edwin</span></span>
+            <span class="l" style="--i:1"><span class="ok">200</span>OK</span>
+            <span class="l" style="--i:2">{</span>
+            <span class="l" style="--i:3">  <span class="k">"rol"</span>: <span class="s">"Backend junior"</span>,</span>
+            <span class="l" style="--i:4">  <span class="k">"stack"</span>: [<span class="s">"NestJS"</span>, <span class="s">"TypeScript"</span>,</span>
+            <span class="l" style="--i:5">            <span class="s">"PHP 8"</span>, <span class="s">"PostgreSQL"</span>,</span>
+            <span class="l" style="--i:6">            <span class="s">"MongoDB"</span>, <span class="s">"Redis"</span>],</span>
+            <span class="l" style="--i:7">  <span class="k">"ciudad"</span>: <span class="s">"Cali, Colombia"</span>,</span>
+            <span class="l" style="--i:8">  <span class="k">"disponible"</span>: <span class="s">"de inmediato"</span></span>
+            <span class="l" style="--i:9">}<span class="cursor" aria-hidden="true"></span></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="proyectos" aria-labelledby="h-proyectos" data-reveal>
         <h2 id="h-proyectos">Proyectos</h2>
         <p class="sub">Lo que he construido, con el stack y mi parte en cada uno.</p>
 
-        <article class="row">
+        <article class="row" data-reveal>
+          <span class="num" aria-hidden="true">01</span>
           <h3>Gestión Comercial<span class="when">Septiembre a noviembre de 2026</span></h3>
           <div>
             <p>ERP ligero para negocios que compran, almacenan y venden por peso o por unidad. Construí la API REST en PHP 8.4 + MySQL 8 y la interfaz en React 18 + TypeScript: autenticación JWT con refresh token, rate limiting persistido en MySQL, roles jerárquicos validados en la API, cartera, caja, estado de resultados e indicadores (margen, punto de equilibrio, DSO, rotación), reportes PDF, escaneo por QR y copias de seguridad. Operativo en entorno local.</p>
             <span class="stack">PHP 8.4, MySQL 8, React 18, TypeScript, Docker, nginx, PHPUnit</span>
           </div>
-          <a class="go" href="https://github.com/wytreep/gestion-comercial">Ver código</a>
+          <a class="go" href="https://github.com/wytreep/gestion-comercial">Ver código <span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="row">
+        <article class="row" data-reveal>
+          <span class="num" aria-hidden="true">02</span>
           <h3>Reity<span class="when">2026 · 8 sprints completados</span></h3>
           <div>
             <p>App móvil de finanzas personales. Construí la API REST con NestJS, TypeORM, PostgreSQL y Redis (transacciones, categorías y presupuestos con alertas al 80 % y al 100 %) y las pantallas de panel, transacciones y presupuestos. Agregué rotación de refresh tokens, bloqueo de cuenta, OTP por correo, rate limiting, CORS estricto, Helmet con CSP, logs de auditoría y criterios de la Ley 1581.</p>
             <span class="stack">React Native, Expo, NestJS, TypeScript, TypeORM, PostgreSQL, Redis</span>
           </div>
-          <a class="go" href="https://github.com/wytreep/Reity">Ver código</a>
+          <a class="go" href="https://github.com/wytreep/Reity">Ver código <span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="row">
+        <article class="row" data-reveal>
+          <span class="num" aria-hidden="true">03</span>
           <h3>ProLink<span class="when">Desde mayo de 2026 · en desarrollo</span></h3>
           <div>
             <p>App móvil de empleabilidad y finanzas para estudiantes universitarios: ofertas de prácticas, brecha de habilidades y presupuesto personal. Diseño la arquitectura en 3 capas y el modelo de datos del backend (Node.js, Express y TypeScript sobre MongoDB Atlas), la autenticación con roles de estudiante y empresa, el OTP de 6 dígitos y la sincronización offline sin duplicados. Traduje 8 épicas y 32 historias de usuario a endpoints y modelos en Jira.</p>
             <span class="stack">React Native, Expo, Node.js, Express, TypeScript, MongoDB</span>
           </div>
-          <a class="go" href="https://github.com/wytreep/prolink">Ver código</a>
+          <a class="go" href="https://github.com/wytreep/prolink">Ver código <span aria-hidden="true">↗</span></a>
         </article>
 
-        <article class="row">
+        <article class="row" data-reveal>
+          <span class="num" aria-hidden="true">04</span>
           <h3>UNI-VIRTUAL<span class="when">2026-I · equipo de 6</span></h3>
           <div>
             <p>Plataforma académica (LMS) modular con arquitectura MVC y 4 roles de usuario (administrador, profesor, estudiante y directivo). Su API REST tiene más de 21 endpoints y entrega video con HTTP Range. Apliqué patrones de diseño (Singleton PDO, Template Method, Composite), pruebas automatizadas y Scrum en Jira durante 5 sprints.</p>
             <span class="stack">PHP 8 (MVC), MySQL 8, React 18, Pytest, Playwright, Selenium, Jitsi API, Jira</span>
           </div>
-          <a class="go" href="https://github.com/wytreep/univirtual">Ver código</a>
+          <a class="go" href="https://github.com/wytreep/univirtual">Ver código <span aria-hidden="true">↗</span></a>
         </article>
 
-        <ul class="more">
+        <ul class="more" data-reveal>
           <li>Más repositorios en <a href="https://github.com/wytreep">github.com/wytreep</a>.</li>
         </ul>
       </section>
 
-      <section id="educacion" class="timeline" aria-labelledby="h-educacion">
+      <section id="educacion" class="timeline" aria-labelledby="h-educacion" data-reveal>
         <h2 id="h-educacion">Educación</h2>
         <p class="sub">Formación y certificaciones.</p>
-        <div class="row">
+        <div class="row" data-reveal>
           <h3>Ingeniería de Sistemas y Computación<span class="when">2022 hasta hoy</span></h3>
           <p>Institución Universitaria Antonio José Camacho (UNIAJC), Cali. 7.º semestre. Énfasis en backend, arquitectura de software, bases de datos relacionales y redes. Materias relevantes: Bases de datos, Redes de computadores, Ingeniería de software y Programación. Graduación esperada: junio de 2028.</p>
         </div>
-        <div class="row">
+        <div class="row" data-reveal>
           <h3>Linux Unhatched<span class="when">Octubre de 2025</span></h3>
           <p>Certificación de Cisco Networking Academy. Fundamentos de Linux, línea de comandos y sistema de archivos.</p>
         </div>
-        <div class="row">
+        <div class="row" data-reveal>
           <h3>Microsoft · Cursos de soporte TI y ciberseguridad<span class="when">Noviembre – diciembre de 2026</span></h3>
           <p>Cinco cursos de Microsoft vía Coursera: Introduction to Computers; Introduction to Secure Networking; Essential Aspects of Software, Hardware, and Data Backup; Cybersecurity and Privacy; The Microsoft 365 Ecosystem.</p>
         </div>
-        <div class="row">
+        <div class="row" data-reveal>
           <h3>Claude Code in Action<span class="when">2026</span></h3>
           <p>Badge de Claude Academy (Anthropic).</p>
         </div>
       </section>
 
-      <section id="habilidades" aria-labelledby="h-habilidades">
+      <section id="habilidades" aria-labelledby="h-habilidades" data-reveal>
         <h2 id="h-habilidades">Habilidades</h2>
-        <dl class="skills">
-          <dt>Backend (stack principal)</dt><dd>TypeScript, Node.js, NestJS, Express, PHP 8.4 (POO/MVC), APIs REST</dd>
-          <dt>Bases de datos y caché</dt><dd>PostgreSQL, MySQL 8, MongoDB, Redis, TypeORM</dd>
-          <dt>Entorno, pruebas y gestión</dt><dd>Docker, Docker Compose, nginx, Linux, Git, GitHub, PHPUnit, Pytest, Jira, Scrum</dd>
-          <dt>Soporte TI</dt><dd>Windows 10/11, Linux, Microsoft 365, diagnóstico de hardware y software, respaldos y recuperación, redes TCP/IP y subnetting, mesa de ayuda con Jira</dd>
-          <dt>Arquitectura y seguridad</dt><dd>JWT con refresh tokens, RBAC, OTP, rate limiting, Ley 1581 de 2012</dd>
-          <dt>Frontend y móvil</dt><dd>React 18 con TypeScript, React Native, Expo</dd>
-          <dt>Idiomas</dt><dd>Español nativo. Inglés A2: leo documentación técnica y código.</dd>
-        </dl>
+        <p class="sub">Solo lo que puedo defender en entrevista, con proyectos que lo respaldan.</p>
+        <div class="skillgrid">
+          <div class="skillcard" data-reveal>
+            <h3>Backend</h3>
+            <p class="chiprow">
+              <span class="chip">TypeScript</span><span class="chip">Node.js</span><span class="chip">NestJS</span><span class="chip">Express</span><span class="chip">PHP 8</span><span class="chip">APIs REST</span>
+            </p>
+          </div>
+          <div class="skillcard" data-reveal>
+            <h3>Datos y caché</h3>
+            <p class="chiprow">
+              <span class="chip">PostgreSQL</span><span class="chip">MySQL 8</span><span class="chip">MongoDB</span><span class="chip">Redis</span><span class="chip">TypeORM</span>
+            </p>
+          </div>
+          <div class="skillcard" data-reveal>
+            <h3>Entorno y pruebas</h3>
+            <p class="chiprow">
+              <span class="chip">Docker</span><span class="chip">Docker Compose</span><span class="chip">nginx</span><span class="chip">Linux</span><span class="chip">Git</span><span class="chip">PHPUnit</span><span class="chip">Pytest</span><span class="chip">Jira</span><span class="chip">Scrum</span>
+            </p>
+          </div>
+          <div class="skillcard" data-reveal>
+            <h3>Soporte TI</h3>
+            <p class="chiprow">
+              <span class="chip">Windows 10/11</span><span class="chip">Microsoft 365</span><span class="chip">Diagnóstico</span><span class="chip">Respaldos</span><span class="chip">TCP/IP</span><span class="chip">Subnetting</span><span class="chip">Mesa de ayuda</span>
+            </p>
+          </div>
+          <div class="skillcard" data-reveal>
+            <h3>Seguridad</h3>
+            <p class="chiprow">
+              <span class="chip">JWT + refresh</span><span class="chip">RBAC</span><span class="chip">OTP</span><span class="chip">Rate limiting</span><span class="chip">Ley 1581</span>
+            </p>
+          </div>
+          <div class="skillcard" data-reveal>
+            <h3>Frontend y móvil</h3>
+            <p class="chiprow">
+              <span class="chip">React 18</span><span class="chip">React Native</span><span class="chip">Expo</span>
+            </p>
+          </div>
+          <div class="skillcard" data-reveal>
+            <h3>Idiomas</h3>
+            <p class="chiprow">
+              <span class="chip">Español nativo</span><span class="chip">Inglés A2 · leo documentación</span>
+            </p>
+          </div>
+        </div>
       </section>
 
-      <section id="contacto" class="contact" aria-labelledby="h-contacto">
+      <section id="contacto" class="contact" aria-labelledby="h-contacto" data-reveal>
         <h2 id="h-contacto">¿Tienes una vacante junior o una pasantía en backend o soporte TI?</h2>
         <p class="sub">Escríbeme y te respondo pronto.</p>
         <div class="actions">
@@ -148,7 +225,65 @@
       </section>
     </main>
 
-    <footer>Cali, Colombia. © 2026 Edwin Carabalí.</footer>
+    <footer>Hecho a mano con HTML, CSS y un robot llamado Píxel. Cali, Colombia. © 2026 Edwin Carabalí.</footer>
+  </div>
+
+  <div class="bot" id="bot">
+    <div class="bot-panel" id="bot-panel" role="dialog" aria-modal="false" aria-label="Píxel, asistente de Edwin" hidden>
+      <header class="bot-head">
+        <svg class="mascot mascot-mini" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+          <g class="m-float">
+            <line class="antenna" x1="60" y1="12" x2="60" y2="26"/>
+            <circle class="bulb" cx="60" cy="8" r="5"/>
+            <rect class="shell" x="18" y="24" width="84" height="58" rx="18"/>
+            <rect class="screen" x="30" y="36" width="60" height="34" rx="12"/>
+            <g class="eyes">
+              <circle class="eye" cx="48" cy="53" r="6.5"/>
+              <circle class="eye" cx="72" cy="53" r="6.5"/>
+              <circle class="pupil" cx="48" cy="53" r="2.6"/>
+              <circle class="pupil" cx="72" cy="53" r="2.6"/>
+            </g>
+            <path class="mouth" d="M53 62 Q60 67 67 62"/>
+            <rect class="shell" x="34" y="86" width="52" height="26" rx="12"/>
+            <text class="chest" x="60" y="105" text-anchor="middle">&lt;/&gt;</text>
+          </g>
+        </svg>
+        <div>
+          <strong>Píxel</strong>
+          <span class="bot-status"><span class="live" aria-hidden="true"></span> asistente de Edwin</span>
+        </div>
+        <button class="bot-close" id="bot-close" type="button" aria-label="Cerrar asistente">×</button>
+      </header>
+      <div class="bot-log" id="bot-log"></div>
+      <p class="visually-hidden" id="bot-status" role="status" aria-live="polite"></p>
+      <div class="bot-chips" id="bot-chips"></div>
+      <form class="bot-form" id="bot-form">
+        <label class="visually-hidden" for="bot-input">Escribe tu pregunta</label>
+        <input id="bot-input" type="text" autocomplete="off" maxlength="140" placeholder="Escribe tu pregunta…">
+        <button type="submit" aria-label="Enviar pregunta">→</button>
+      </form>
+    </div>
+
+    <button class="bot-launcher" id="bot-launcher" type="button" aria-expanded="false" aria-controls="bot-panel" aria-label="Abrir el asistente Píxel">
+      <svg class="mascot mascot-launcher" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+        <g class="m-float">
+          <line class="antenna" x1="60" y1="12" x2="60" y2="26"/>
+          <circle class="bulb" cx="60" cy="8" r="5"/>
+          <rect class="shell" x="18" y="24" width="84" height="58" rx="18"/>
+          <rect class="screen" x="30" y="36" width="60" height="34" rx="12"/>
+          <g class="eyes">
+            <circle class="eye" cx="48" cy="53" r="6.5"/>
+            <circle class="eye" cx="72" cy="53" r="6.5"/>
+            <circle class="pupil" cx="48" cy="53" r="2.6"/>
+            <circle class="pupil" cx="72" cy="53" r="2.6"/>
+          </g>
+          <path class="mouth" d="M53 62 Q60 67 67 62"/>
+          <rect class="shell" x="34" y="86" width="52" height="26" rx="12"/>
+          <text class="chest" x="60" y="105" text-anchor="middle">&lt;/&gt;</text>
+        </g>
+      </svg>
+      <span>¿Te ayudo?</span>
+    </button>
   </div>
 
   <script src="script.js"></script>
